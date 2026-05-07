@@ -1,0 +1,2 @@
+# AUTOMATED-SKIN-LESION-CLASSIFICATION-USING-PRE-TRAINED-DEEP-CONVOLUTIONAL-NEURAL-NETWORK-MODELS
+The AI-Powered Skin Lesion Classification System is an intelligent medical image analysis platform designed to automatically identify and classify different types of skin lesions using deep learning techniques. Early detection of skin diseases such as melanoma and other dermatological conditions is important for effective treatment. 
